@@ -34,7 +34,7 @@ Mahasiswa: Mengambil (menambah) atau men-drop (menghapus) mata kuliah miliknya s
 - Antarmuka responsif menggunakan Tailwind CSS + ikon Lucide
 
 ## 5. Akun Demo (hasil seeder)
-
+user: gmail (password)
 Admin: admin@siakad.test (password)
 Mahasiswa: jaki@gmail.com (password)
 Mahasiswa: jay@gmail.com (password)
